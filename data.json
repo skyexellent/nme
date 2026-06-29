@@ -14,15 +14,16 @@
       "bio": "",
       "avatar": "",
       "createdAt": 1782664712688,
-      "lastSeen": 1782694098284
+      "lastSeen": 1782696503218,
+      "verified": true
     },
     "bbbb": {
       "password": "bbbbbb",
       "name": "ssss",
       "bio": "",
-      "avatar": "",
+      "avatar": "/uploads/1782696536829_icon.img.png",
       "createdAt": 1782681518304,
-      "lastSeen": 1782694052025,
+      "lastSeen": 1782696647991,
       "isBot": false,
       "premium": false,
       "stars": 100,
@@ -36,6 +37,15 @@
       "createdAt": 1782691081375,
       "lastSeen": 1782694089723,
       "verified": true
+    },
+    "dddd": {
+      "password": "dddddd",
+      "name": "iulil",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1782696402811,
+      "lastSeen": 1782696479983,
+      "verified": false
     }
   },
   "messages": {
@@ -318,7 +328,8 @@
         "reactions": {},
         "edited": false,
         "views": [
-          "durov"
+          "durov",
+          "bbbb"
         ]
       },
       {
@@ -333,8 +344,115 @@
         "reactions": {},
         "edited": false,
         "views": [
-          "durov"
+          "durov",
+          "bbbb"
         ]
+      },
+      {
+        "id": "mqyilalvn9usasmma",
+        "from": "durov",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782695027443,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "durov",
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqyjh06afpzo7k4vf",
+        "from": "durov",
+        "text": "sss",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782696506914,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "durov",
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqyjh4tveov82uhlu",
+        "from": "bbbb",
+        "text": "sss",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782696512947,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqyji29du8i9v5r20",
+        "from": "durov",
+        "text": "ww",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782696556273,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "durov",
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqyjk5f56hz0a9azb",
+        "from": "bbbb",
+        "text": "sss",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782696653681,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqyjklqxxgn7effpk",
+        "from": "bbbb",
+        "text": "sss",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782696674841,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqyjkoyx45gyuyrdf",
+        "from": "durov",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782696679017,
+        "reactions": {},
+        "edited": false,
+        "views": []
       }
     ],
     "bbbb_ssss": [
@@ -535,7 +653,42 @@
         "reactions": {},
         "edited": false,
         "views": [
-          "bbbb"
+          "bbbb",
+          "durovs"
+        ]
+      }
+    ],
+    "dddd_durov": [
+      {
+        "id": "mqyjgj9e2q0xbjjlz",
+        "from": "dddd",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782696484994,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "dddd"
+        ]
+      }
+    ],
+    "bbbb_dddd": [
+      {
+        "id": "mqyjgqjm2avofzixf",
+        "from": "dddd",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782696494434,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "dddd"
         ]
       }
     ]
@@ -577,6 +730,19 @@
       "inviteCode": "J8WAEWJ7",
       "verified": true,
       "createdAt": 1782691280511
+    },
+    "1782696578049": {
+      "id": "1782696578049",
+      "name": "sss",
+      "username": "sssss",
+      "description": "",
+      "owner": "bbbb",
+      "members": {
+        "bbbb": "owner"
+      },
+      "inviteCode": "T1OIX9IQ",
+      "verified": false,
+      "createdAt": 1782696578049
     }
   },
   "channels": {
@@ -639,12 +805,12 @@
     },
     "durov": {
       "theme": "dark",
-      "hideLastSeen": false,
+      "hideLastSeen": true,
       "notifications": true,
       "sounds": true
     },
     "bbbb": {
-      "theme": "light",
+      "theme": "dark",
       "notifications": true,
       "sounds": true,
       "hideLastSeen": false
@@ -654,12 +820,19 @@
       "notifications": true,
       "sounds": true,
       "hideLastSeen": false
+    },
+    "dddd": {
+      "theme": "dark",
+      "notifications": true,
+      "sounds": true,
+      "hideLastSeen": false
     }
   },
   "inviteLinks": {
     "XVPFN4EG": "mqy0ivvsdu8h",
     "D6VFNS87": "1782683414870",
-    "J8WAEWJ7": "1782691280511"
+    "J8WAEWJ7": "1782691280511",
+    "T1OIX9IQ": "1782696578049"
   },
   "savedMessages": {
     "bbbb": [],
@@ -684,11 +857,13 @@
         "savedAt": 1782681655200
       }
     ],
-    "durovs": []
+    "durovs": [],
+    "dddd": []
   },
   "notes": {
     "bbbb": [],
-    "durovs": []
+    "durovs": [],
+    "dddd": []
   },
   "drafts": {},
   "folders": {
@@ -703,6 +878,12 @@
         "name": "Все",
         "chats": []
       }
+    ],
+    "dddd": [
+      {
+        "name": "Все",
+        "chats": []
+      }
     ]
   },
   "blockList": {},
@@ -710,7 +891,8 @@
   "archiveList": {},
   "contacts": {
     "bbbb": {},
-    "durovs": {}
+    "durovs": {},
+    "dddd": {}
   },
   "views": {},
   "verifications": {},
