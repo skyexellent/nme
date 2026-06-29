@@ -1,0 +1,718 @@
+{
+  "users": {
+    "ssss": {
+      "password": "ssssss",
+      "name": "sky",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1782664668784,
+      "lastSeen": 1782681629765
+    },
+    "durov": {
+      "password": "ssssss",
+      "name": "sky",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1782664712688,
+      "lastSeen": 1782694098284
+    },
+    "bbbb": {
+      "password": "bbbbbb",
+      "name": "ssss",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1782681518304,
+      "lastSeen": 1782694052025,
+      "isBot": false,
+      "premium": false,
+      "stars": 100,
+      "verified": true
+    },
+    "durovs": {
+      "password": "ssssss",
+      "name": "iulil",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1782691081375,
+      "lastSeen": 1782694089723,
+      "verified": true
+    }
+  },
+  "messages": {
+    "durov_ssss": [
+      {
+        "id": "mqy0iq5sl9tlh6rf",
+        "from": "ssss",
+        "text": "w",
+        "file": null,
+        "fileName": null,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782664674544,
+        "reactions": {},
+        "edited": false
+      },
+      {
+        "id": "mqy0k5pz0mb7utvm",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "fileName": null,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782664741367,
+        "reactions": {},
+        "edited": false
+      },
+      {
+        "id": "mqy0kapjjusgk5py",
+        "from": "durov",
+        "text": "s",
+        "file": null,
+        "fileName": null,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782664747831,
+        "reactions": {},
+        "edited": false
+      },
+      {
+        "id": "mqy13b7zp6wt1cetj",
+        "from": "ssss",
+        "text": "ssss",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665634959,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqy13cgvnzy7r9eks",
+        "from": "ssss",
+        "text": "ss",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665636575,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqy13e8nr7adtmxbg",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665638871,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqy13f5yxae1fcnyc",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665640070,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqy13gefzp9vvuyx6",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665641671,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqy13izjq4l8m9xxr",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665645023,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqy13mb3miraoppxd",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665649327,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqy16v3rj4phm91b5",
+        "from": "durov",
+        "text": "s",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665800695,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqy1721jta20xrf09",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782665809687,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null
+      },
+      {
+        "id": "mqyai1h49r94yf04x",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681438712,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "ssss"
+        ]
+      },
+      {
+        "id": "mqyaiikws85xmlmz8",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681460880,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "ssss"
+        ]
+      },
+      {
+        "id": "mqyaj2d4snbu6e80y",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681486520,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "ssss"
+        ]
+      }
+    ],
+    "durovs_ssss": [
+      {
+        "id": "mqy0irvroe4i3x9x",
+        "from": "ssss",
+        "text": "s",
+        "file": null,
+        "fileName": null,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782664676775,
+        "reactions": {},
+        "edited": false
+      },
+      {
+        "id": "mqy0itrc62sm8crw",
+        "from": "ssss",
+        "text": "😂",
+        "file": null,
+        "fileName": null,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782664679208,
+        "reactions": {},
+        "edited": false
+      }
+    ],
+    "bbbb_durov": [
+      {
+        "id": "mqyak0i0wfokewhr9",
+        "from": "bbbb",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681530760,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "bbbb",
+          "durov"
+        ]
+      },
+      {
+        "id": "mqyi2evxoo6p62vin",
+        "from": "durov",
+        "text": "bbbb",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782694146525,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "durov",
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqyi2uz1bbd885gvi",
+        "from": "durov",
+        "text": "🎤 Голосовое",
+        "file": "/uploads/1782694167370_voice.webm",
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782694167373,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "durov"
+        ]
+      },
+      {
+        "id": "mqyi321c4fi6btdxa",
+        "from": "durov",
+        "text": "📷 icon.img.png",
+        "file": "/uploads/1782694176527_icon.img.png",
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782694176528,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "durov"
+        ]
+      }
+    ],
+    "bbbb_ssss": [
+      {
+        "id": "mqyamf9kd23p4xbts",
+        "from": "bbbb",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681643208,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "bbbb",
+          "ssss"
+        ]
+      },
+      {
+        "id": "mqyanbcnrr2641gwe",
+        "from": "bbbb",
+        "text": "sss",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681684791,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "bbbb",
+          "ssss"
+        ]
+      },
+      {
+        "id": "mqyani5jq1yz32ew3",
+        "from": "ssss",
+        "text": "🗑️ Сообщение удалено",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681693607,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "ssss",
+          "bbbb"
+        ],
+        "deleted": true
+      },
+      {
+        "id": "mqybp8gu2k4sabcgt",
+        "from": "bbbb",
+        "text": "ssss",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782683453982,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "bbbb",
+          "ssss"
+        ]
+      },
+      {
+        "id": "mqyga9rj5vfivpbod",
+        "from": "bbbb",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782691153903,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "bbbb"
+        ]
+      }
+    ],
+    "group_1782683414870": [
+      {
+        "id": "mqyboizjxdd2gdxwk",
+        "from": "bbbb",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782683420959,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": []
+      },
+      {
+        "id": "mqygd3qv636evt6r5",
+        "from": "bbbb",
+        "text": "S",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782691286071,
+        "reactions": {},
+        "edited": false,
+        "views": []
+      }
+    ],
+    "1782691030023_bbbb": [
+      {
+        "id": "mqyg7sgmol3rvqa2p",
+        "from": "bbbb",
+        "text": "📷 icon.img.png",
+        "file": "/uploads/1782691038164_icon.img.png",
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782691038166,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqyg7ytxtvi3xbsf9",
+        "from": "bbbb",
+        "text": "📷 icon.img.png",
+        "file": "/uploads/1782691046419_icon.img.png",
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782691046421,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "bbbb"
+        ]
+      }
+    ],
+    "channel_1782691030023": [
+      {
+        "id": "mqyg7vpzbp29m6pp7",
+        "from": "bbbb",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782691042391,
+        "reactions": {},
+        "edited": false,
+        "views": []
+      }
+    ],
+    "bbbb_durovs": [
+      {
+        "id": "mqyga0zjv58778dw5",
+        "from": "durovs",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "time": 1782691142527,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "durovs",
+          "bbbb"
+        ]
+      },
+      {
+        "id": "mqygceany0krehxl7",
+        "from": "bbbb",
+        "text": "@SSSSS",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [
+          "SSSSS"
+        ],
+        "time": 1782691253087,
+        "reactions": {},
+        "edited": false,
+        "views": [
+          "bbbb"
+        ]
+      }
+    ]
+  },
+  "groups": {
+    "mqy0ivvsdu8h": {
+      "id": "mqy0ivvsdu8h",
+      "name": "s",
+      "description": "",
+      "owner": "ssss",
+      "admins": {},
+      "members": {
+        "ssss": "owner"
+      },
+      "banned": {},
+      "inviteCode": "XVPFN4EG",
+      "createdAt": 1782664681960
+    },
+    "1782683414870": {
+      "id": "1782683414870",
+      "name": "gay chat",
+      "owner": "bbbb",
+      "members": {
+        "bbbb": "owner"
+      },
+      "inviteCode": "D6VFNS87",
+      "createdAt": 1782683414871,
+      "verified": true
+    },
+    "1782691280511": {
+      "id": "1782691280511",
+      "name": "S",
+      "username": "SSSSSSS",
+      "description": "",
+      "owner": "bbbb",
+      "members": {
+        "bbbb": "owner"
+      },
+      "inviteCode": "J8WAEWJ7",
+      "verified": true,
+      "createdAt": 1782691280511
+    }
+  },
+  "channels": {
+    "1782691030023": {
+      "id": "1782691030023",
+      "name": "sex",
+      "username": "sex",
+      "description": "",
+      "owner": "bbbb",
+      "subscribers": {
+        "bbbb": true
+      },
+      "verified": true,
+      "createdAt": 1782691030023
+    },
+    "1782691189735": {
+      "id": "1782691189735",
+      "name": "sex",
+      "username": "sssss",
+      "description": "",
+      "owner": "durovs",
+      "subscribers": {
+        "durovs": true
+      },
+      "verified": true,
+      "createdAt": 1782691189735
+    }
+  },
+  "stories": {},
+  "pinnedMessages": {
+    "bbbb_ssss": [
+      {
+        "id": "mqyamf9kd23p4xbts",
+        "from": "bbbb",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681643208,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "bbbb",
+          "ssss"
+        ],
+        "pinnedBy": "ssss",
+        "pinnedAt": 1782681653896
+      }
+    ]
+  },
+  "userSettings": {
+    "ssss": {
+      "theme": "light",
+      "hideLastSeen": false,
+      "notifications": true,
+      "sounds": true
+    },
+    "durov": {
+      "theme": "dark",
+      "hideLastSeen": false,
+      "notifications": true,
+      "sounds": true
+    },
+    "bbbb": {
+      "theme": "light",
+      "notifications": true,
+      "sounds": true,
+      "hideLastSeen": false
+    },
+    "durovs": {
+      "theme": "light",
+      "notifications": true,
+      "sounds": true,
+      "hideLastSeen": false
+    }
+  },
+  "inviteLinks": {
+    "XVPFN4EG": "mqy0ivvsdu8h",
+    "D6VFNS87": "1782683414870",
+    "J8WAEWJ7": "1782691280511"
+  },
+  "savedMessages": {
+    "bbbb": [],
+    "ssss": [
+      {
+        "id": "mqyamf9kd23p4xbts",
+        "from": "bbbb",
+        "text": "s",
+        "file": null,
+        "viewOnce": false,
+        "replyTo": null,
+        "mentions": [],
+        "hashtags": [],
+        "time": 1782681643208,
+        "reactions": {},
+        "edited": false,
+        "selfDestruct": null,
+        "views": [
+          "bbbb",
+          "ssss"
+        ],
+        "savedAt": 1782681655200
+      }
+    ],
+    "durovs": []
+  },
+  "notes": {
+    "bbbb": [],
+    "durovs": []
+  },
+  "drafts": {},
+  "folders": {
+    "bbbb": [
+      {
+        "name": "Все чаты",
+        "chats": []
+      }
+    ],
+    "durovs": [
+      {
+        "name": "Все",
+        "chats": []
+      }
+    ]
+  },
+  "blockList": {},
+  "muteList": {},
+  "archiveList": {},
+  "contacts": {
+    "bbbb": {},
+    "durovs": {}
+  },
+  "views": {},
+  "verifications": {},
+  "bots": {}
+}
